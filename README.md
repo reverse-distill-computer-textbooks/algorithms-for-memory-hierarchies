@@ -1,24 +1,11 @@
-# Algorithms for Memory Hierarchies: Advanced Lectures — Meyer, Sanders and Sibeyn (eds., 2003)
+# Algorithms for Memory Hierarchies: Advanced Lectures
 
-Independent, original study guide for upper-level computer science students. This is a **starter companion**, not a complete chapter-by-chapter replacement for the source book.
+[Read the study guide](https://reverse-distill-computer-textbooks.github.io/algorithms-for-memory-hierarchies/) · [Springer’s table of contents](https://link.springer.com/book/10.1007/3-540-36574-5)
 
-## Read online
+Original study notes for the 16 chapters of the 2003 collection edited by Ulrich Meyer, Peter Sanders, and Jop Sibeyn (LNCS 2625). Each note links to the corresponding chapter and provides a worked example, why/when guidance, a practice question, and a runnable lab in Python and Rust. The notes are independent of Springer’s text and illustrations. The previous five topic modules and edition-history note are still in the reader, and their old links are unchanged.
 
-https://reverse-distill-computer-textbooks.github.io/algorithms-for-memory-hierarchies/ (requires GitHub Pages to be enabled).
+Start with chapter 1, then compare the conflict-cache experiment in chapter 8 with the recursive transpose in chapter 9. In chapters 14–16, check which cost model you are using before drawing a performance conclusion.
 
-Open Settings → Pages → Deploy from a branch → main / (root) → Save. If Pages is already enabled, no change is required. To run locally: `python3 -m http.server 8000` and visit http://localhost:8000. The reader uses CDN-hosted Markdown rendering, sanitization and syntax highlighting; internet access is needed for these libraries. Search matches words across all chapter text; chapter links are shareable.
+For a local checkout, run `python3 -m http.server 8000` and visit http://localhost:8000. An Internet connection loads the pinned rendering libraries; Markdown is viewable in raw form without them. The sidebar and chapter index use the same catalog. Search looks across chapter notes and original modules.
 
-## Study approach
-
-Read the concept, why/when and tradeoffs; run the original examples; answer the exam question before reading its solution. Python examples use Python 3.10+; C++ examples are snippets for C++17 or CUDA where indicated, not standalone executables. Examples have not been executed as part of this commit. Check the official reference for the book's chapter sequence and fuller coverage.
-
-- [Block-transfer cost models](notes/chapter-01.md)
-- [External sorting and streaming](notes/chapter-02.md)
-- [Blocked indexing and range queries](notes/chapter-03.md)
-- [Recursive tiling and locality](notes/chapter-04.md)
-- [Database joins and partitioning](notes/chapter-05.md)
-- [Edition history and further study](notes/edition-history.md)
-
-## Reference
-
-[Official book or author page](https://link.springer.com/book/10.1007/3-540-36574-5). The guide uses its own instructional organization, examples and wording. No book text or illustrations are reproduced. Existing repository license retained.
+See [Python and Rust labs](labs/README.md) for commands and model assumptions. The repository retains its MIT license; the source book is not included or relicensed.

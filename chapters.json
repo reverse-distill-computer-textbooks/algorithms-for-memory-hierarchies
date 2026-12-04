@@ -1,6 +1,146 @@
 {
-  "title": "Memory-Aware Algorithms — Study Guide",
-  "chapters": [
+  "parts": [
+    {
+      "title": "External-memory models and algorithms",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-01",
+              "number": 1,
+              "title": "Models and lower bounds",
+              "path": "chapters/ch-01.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_1"
+            },
+            {
+              "id": "ch-02",
+              "number": 2,
+              "title": "Basic external-memory data structures",
+              "path": "chapters/ch-02.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_2"
+            },
+            {
+              "id": "ch-03",
+              "number": 3,
+              "title": "Designing I/O-efficient algorithms",
+              "path": "chapters/ch-03.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_3"
+            },
+            {
+              "id": "ch-04",
+              "number": 4,
+              "title": "Elementary external-memory graph algorithms",
+              "path": "chapters/ch-04.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_4"
+            },
+            {
+              "id": "ch-05",
+              "number": 5,
+              "title": "I/O-efficient sparse graph algorithms",
+              "path": "chapters/ch-05.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_5"
+            },
+            {
+              "id": "ch-06",
+              "number": 6,
+              "title": "External-memory computational geometry",
+              "path": "chapters/ch-06.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_6"
+            },
+            {
+              "id": "ch-07",
+              "number": 7,
+              "title": "Full-text indexes in external memory",
+              "path": "chapters/ch-07.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Caches, numerical kernels and search",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-08",
+              "number": 8,
+              "title": "Hardware caches and the TLB",
+              "path": "chapters/ch-08.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_8"
+            },
+            {
+              "id": "ch-09",
+              "number": 9,
+              "title": "Cache-oblivious algorithms",
+              "path": "chapters/ch-09.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_9"
+            },
+            {
+              "id": "ch-10",
+              "number": 10,
+              "title": "Cache-aware numerical algorithms",
+              "path": "chapters/ch-10.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_10"
+            },
+            {
+              "id": "ch-11",
+              "number": 11,
+              "title": "Memory limits in AI search",
+              "path": "chapters/ch-11.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Storage, databases and parallel systems",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-12",
+              "number": 12,
+              "title": "Algorithms for storage networks",
+              "path": "chapters/ch-12.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_12"
+            },
+            {
+              "id": "ch-13",
+              "number": 13,
+              "title": "File-system architectures",
+              "path": "chapters/ch-13.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_13"
+            },
+            {
+              "id": "ch-14",
+              "number": 14,
+              "title": "Relational databases and the memory hierarchy",
+              "path": "chapters/ch-14.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_14"
+            },
+            {
+              "id": "ch-15",
+              "number": 15,
+              "title": "Hierarchical parallel models and tools",
+              "path": "chapters/ch-15.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_15"
+            },
+            {
+              "id": "ch-16",
+              "number": 16,
+              "title": "Memory-conscious parallel sorting",
+              "path": "chapters/ch-16.md",
+              "source": "https://link.springer.com/chapter/10.1007/3-540-36574-5_16"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
     {
       "id": "chapter-01",
       "title": "Block-transfer cost models",

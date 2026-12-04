@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="245" viewBox="0 0 680 245" role="img" aria-labelledby="title desc">
+  <title id="title">Same grid, different visit order</title>
+  <desc id="desc">Four rows show two blocks each. A row visit reuses four cells from one block before moving on. A column visit touches four distinct blocks before it can reuse the first block.</desc>
+  <rect width="680" height="245" rx="12" fill="#f1f5f9"/>
+  <defs>
+    <g id="row"><rect x="0" y="0" width="112" height="26" rx="3" fill="#cfe6ff"/><rect x="114" y="0" width="112" height="26" rx="3" fill="#d9f1e7"/><path d="M28 0v26 M56 0v26 M84 0v26 M142 0v26 M170 0v26 M198 0v26" stroke="#7890ac" stroke-opacity=".48"/></g>
+    <g id="grid"><use href="#row"/><use href="#row" y="29"/><use href="#row" y="58"/><use href="#row" y="87"/></g>
+    <marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="4" refY="3"><path d="M0 0L5 3 0 6Z" fill="#9a3412"/></marker>
+  </defs>
+  <g fill="#172639" font-family="system-ui,sans-serif" text-anchor="middle">
+    <text x="165" y="35" font-size="20" font-weight="700">Row-major visit</text><text x="515" y="35" font-size="20" font-weight="700">Column-major visit</text>
+    <text x="165" y="207" font-size="14">Reuse neighboring records in one block.</text><text x="515" y="207" font-size="14">Skip to another block on each step.</text>
+  </g>
+  <use href="#grid" x="52" y="58"/><use href="#grid" x="402" y="58"/>
+  <path d="M65 71H151 M415 71V157" stroke="#9a3412" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>
